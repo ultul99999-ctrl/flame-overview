@@ -13,11 +13,11 @@ h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:36px;color:#ffc53
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 20px}.filters button{border-radius:999px;padding:8px 16px;background:#1c1008;color:#c9a582;border:1px solid #4a2c14;font-weight:700;cursor:pointer;font-family:inherit}
 .filters button.on{background:#ffc53d;color:#451a03;font-weight:900}
 .grid{display:grid;grid-template-columns:1fr;gap:20px}.card{background:#1c1008;border:1px solid #4a2c14;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
-.visual{height:176px;position:relative;background:radial-gradient(circle,rgba(255,122,26,.45),#170b04 75%);display:grid;place-items:center}
-.visual img{width:100%;height:100%;object-fit:cover;display:block;background:#2a170b}.icon{font-size:84px;color:#ffc53d;text-shadow:0 0 30px rgba(255,122,26,.8)}
+.visual{height:176px;min-height:176px;max-height:176px;flex:none;overflow:hidden;position:relative;background:radial-gradient(circle,rgba(255,122,26,.45),#170b04 75%);display:grid;place-items:center}
+.visual img{position:absolute;inset:0;width:100%;height:176px;object-fit:cover;object-position:center top;display:block;background:#2a170b}.icon{font-size:84px;color:#ffc53d;text-shadow:0 0 30px rgba(255,122,26,.8)}
 .badge{position:absolute;top:12px;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:900}.status{left:12px}.cat{right:12px;background:rgba(0,0,0,.6);color:#ffc53d}
 .free{background:#059669;color:#fff}.hot{background:#ffc53d;color:#451a03}.askb{background:#a21caf;color:#fff}
-.body{padding:20px;display:flex;flex-direction:column;flex:1}h2{font-family:"Noto Serif TC",serif;font-weight:900;font-size:24px}
+.body{padding:20px;display:flex;flex-direction:column;flex:1;background:#1c1008;position:relative;z-index:1}h2{font-family:"Noto Serif TC",serif;font-weight:900;font-size:24px}
 .intro{color:#c9a582;margin-top:4px}ul{list-style:none;padding:0;margin-top:12px;color:#e8d5bd}li{display:flex;gap:8px;align-items:flex-start;margin:5px 0}.check{width:18px;height:18px;flex:none;margin-top:2px}
 .price{border-top:1px solid #4a2c14;margin-top:16px;padding-top:14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .price b{font-family:"Noto Serif TC",serif;font-size:30px;color:#ffc53d}.price span{color:#c9a582;font-size:14px}
@@ -47,7 +47,7 @@ footer{text-align:center;color:#c9a582;font-size:14px;margin:32px 0}.hide{displa
 <footer>火焰出品・商品持續增加中，新系統上架會更新在這頁。</footer></main>
 <script>
 const P=[
-["火焰分寶","遊戲工具","免費使用","free","🔥","血盟・公會分寶，自動算分紅",["幹部開單、成員 +1 參與","競標或固定金額","金庫抽成後自動均分","天幣・元寶分開算","待繳交、庫存、轉帳、掛賣","都可以客製化"],"免費","目前全部免費使用","https://guild-website-onc0.onrender.com","fenbao.png"],
+["火焰分寶","遊戲工具","免費使用","free","🔥","血盟・公會分寶，自動算分紅",["幹部開單、成員 +1 參與","競標或固定金額","金庫抽成後自動均分","天幣・元寶分開算","待繳交、庫存、轉帳、掛賣","都可以客製化"],"免費","目前全部免費使用","https://guild-website-onc0.onrender.com","fenbao.png?v=2"],
 ["上班族薪資追蹤","上班族工具","熱賣中","hot","👛","每天記加班，自動估實領",["加班、津貼、請假每日記錄","自動估算本月實領","結算日彙總對薪資單","勞保、健保分開算","都可以客製化"],"NT$99","原價 NT$149・一次買斷","https://overtime-salary.onrender.com"],
 ["線上打卡","公司管理","熱賣中","hot","🕐","員工手機打卡，老闆好管理",["GPS 範圍把關","遲到、早退、加班記錄","補打卡、請假申請審核","月出勤匯出","都可以客製化"],"NT$299","原價 NT$399・公司數、員工數不設上限","https://clockin-a7rh.onrender.com"],
 ["工廠排班系統","公司管理","熱賣中","hot","📅","整月班表點格子排班",["早中晚班、員工班別管理","加班費自動估算","每月統計、班表匯出","都可以客製化"],"NT$299","原價 NT$399","https://shift-website-3kpr.onrender.com"],
