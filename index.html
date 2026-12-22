@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>火焰出品｜商品總覽</title>
+<meta name="description" content="火焰出品商品總覽：火焰分寶、上班族薪資追蹤、線上打卡、工廠排班、麻將預約、小店集點、餐飲點餐、寵物美容預約、教室點名、倉庫庫存、Q版頭像設計。都可以客製化，加官方 LINE @036wntvk 詢問。">
+<link rel="icon" href="avatar.png">
+<meta property="og:title" content="火焰出品｜商品總覽">
+<meta property="og:description" content="好用的系統工具，都可以客製化。加官方 LINE @036wntvk 詢問。">
+<meta property="og:image" content="avatar.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0d0a08;--card:#1c140e;--card2:#241a11;--gold:#f5b942;--orange:#ff7a1a;--red:#e83a1e;--text:#fff6ea;--muted:#cbb79e;--line:#4a3319}
+body{background:radial-gradient(900px 500px at 50% -120px,#5a2405 0%,var(--bg) 60%);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.6;padding-bottom:40px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header{text-align:center;padding:36px 16px 10px}
+header img{width:170px;height:170px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 34px rgba(255,122,26,.55)}
+h1{font-size:2.2rem;letter-spacing:.12em;margin-top:14px;background:linear-gradient(180deg,#ffe9a8,#f5b942 45%,#ff7a1a 80%,#e83a1e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin-top:6px}
+.hero-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:700;font-size:1rem;border:1px solid var(--line);background:var(--card2);cursor:pointer}
+.btn-line{background:#06c755;color:#fff;border-color:#06c755}
+.btn-gold{background:linear-gradient(180deg,#ffb03a,#ff7a1a);color:#2a1400;border-color:#ffb03a}
+.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:26px 0 18px}
+.filters button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);font-size:.95rem;cursor:pointer;font-family:inherit}
+.filters button.on{background:linear-gradient(180deg,#ffb03a,#ff7a1a);color:#2a1400;font-weight:700;border-color:#ffb03a}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.9rem}header img{width:140px;height:140px}}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 22px rgba(0,0,0,.45)}
+.card.hide{display:none}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.icon{font-size:2rem;line-height:1}
+.badge{font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:#3a1e05;color:var(--gold);border:1px solid var(--gold);white-space:nowrap}
+.badge.free{background:#06351a;color:#4be38a;border-color:#4be38a}
+.badge.new{background:#3a0d05;color:#ff9a7a;border-color:#ff7a1a}
+h2{font-size:1.3rem}
+.feat{color:var(--muted);font-size:.95rem;flex:1}
+.feat li{margin-left:1.15em}
+.price{font-size:1.15rem;font-weight:800;color:var(--gold)}
+.price s{color:var(--muted);font-weight:400;font-size:.95rem;margin-right:6px}
+.price .ask{font-size:1rem}
+.custom{font-size:.85rem;color:#ffb03a}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.actions .btn{flex:1;text-align:center;padding:10px 8px;font-size:.95rem;min-width:120px}
+.how{margin:36px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
+.how h2{color:var(--gold);margin-bottom:10px}
+.how p{color:var(--muted);max-width:640px;margin:0 auto 8px}
+.qr{width:180px;height:180px;background:#fff;padding:10px;border-radius:16px;margin:14px auto 6px;display:block}
+.line-id{font-size:1.2rem;font-weight:800;color:#4be38a;letter-spacing:.03em}
+.copy{margin-top:10px}
+footer{text-align:center;color:var(--muted);font-size:.88rem;margin-top:30px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#2a1c0e;color:var(--text);border:1px solid var(--gold);padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;font-weight:700;z-index:9}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<header>
+  <img src="avatar.png" alt="火焰出品 Q版吉祥物">
+  <h1>商品總覽</h1>
+  <p class="sub">好用的系統工具，手機電腦都能用<br>全部都可以客製化，依你的需求調整</p>
+  <div class="hero-btns">
+    <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加官方 LINE 詢問</a>
+    <a class="btn" href="#products">看全部商品</a>
+  </div>
+</header>
+
+<main class="wrap" id="products">
+  <nav class="filters" aria-label="商品分類">
+    <button class="on" data-f="all">全部</button>
+    <button data-f="game">遊戲工具</button>
+    <button data-f="work">上班族・工廠</button>
+    <button data-f="shop">開店做生意</button>
+    <button data-f="design">設計接案</button>
+  </nav>
+
+  <section class="grid">
+
+    <article class="card" data-cat="game">
+      <div class="top"><span class="icon">🔥</span><span class="badge free">免費使用</span></div>
+      <h2>火焰分寶</h2>
+      <ul class="feat">
+        <li>血盟・公會・幫派分寶系統</li>
+        <li>幹部開單、成員 +1，競標或固定金額</li>
+        <li>金庫抽成後自動均分，天幣・元寶分開算</li>
+        <li>待繳交、目前庫存、轉帳、掛賣、道具走勢</li>
+        <li>每個血盟資料互不相通，手機電腦都能用</li>
+      </ul>
+      <div class="price">免費</div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://guild-website-onc0.onrender.com" target="_blank" rel="noopener">前往網站</a>
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="work">
+      <div class="top"><span class="icon">💰</span><span class="badge">熱賣中</span></div>
+      <h2>上班族薪資追蹤</h2>
+      <ul class="feat">
+        <li>每天記錄加班、津貼、請假</li>
+        <li>自動估算這個月實領多少</li>
+        <li>每月結算日彙總，薪資單下來對差額</li>
+        <li>勞保、健保分開計算</li>
+        <li>帳號長期保存，換手機也不怕不見</li>
+      </ul>
+      <div class="price"><s>NT$149</s>NT$99</div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://overtime-salary.onrender.com" target="_blank" rel="noopener">前往網站</a>
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="work shop">
+      <div class="top"><span class="icon">🕐</span><span class="badge">熱賣中</span></div>
+      <h2>線上打卡</h2>
+      <ul class="feat">
+        <li>員工手機上下班打卡，GPS 範圍把關</li>
+        <li>遲到、早退、加班自動記錄</li>
+        <li>補打卡、請假線上申請審核</li>
+        <li>月出勤匯出，老闆管理員工</li>
+        <li>公司數、員工數不設上限</li>
+      </ul>
+      <div class="price"><s>NT$399</s>NT$299</div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://clockin-a7rh.onrender.com" target="_blank" rel="noopener">前往網站</a>
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="work">
+      <div class="top"><span class="icon">📅</span><span class="badge">熱賣中</span></div>
+      <h2>工廠排班系統</h2>
+      <ul class="feat">
+        <li>整月班表點格子排班，早中晚班</li>
+        <li>員工、班別自己管理</li>
+        <li>加班費自動估算（1.34／1.67／2 倍）</li>
+        <li>每月統計、班表匯出</li>
+        <li>老闆帳號管理，資料長期保存</li>
+      </ul>
+      <div class="price"><s>NT$399</s>NT$299</div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://shift-website-3kpr.onrender.com" target="_blank" rel="noopener">前往網站</a>
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="shop">
+      <div class="top"><span class="icon">🀄</span><span class="badge">接受詢問</span></div>
+      <h2>麻將牌局預約</h2>
+      <ul class="feat">
+        <li>客人線上選日期、時段、底台預約</li>
+        <li>姓名＋LINE 必填，Email 可留可不留</li>
+        <li>老闆管理預約清單，確認／取消</li>
+        <li>場名、地點、桌數、營業時間自己設定</li>
+      </ul>
+      <div class="price"><span class="ask">價格洽詢</span></div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="shop">
+      <div class="top"><span class="icon">🎟️</span><span class="badge">接受詢問</span></div>
+      <h2>小店會員集點系統</h2>
+      <ul class="feat">
+        <li>會員姓名電話建檔，消費集點</li>
+        <li>集點卡蓋章，集滿自動換贈品扣點</li>
+        <li>集滿點數、贈品內容店家自己設定</li>
+        <li>集點紀錄清楚，不怕紙卡弄丟</li>
+      </ul>
+      <div class="price"><span class="ask">價格洽詢</span></div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="design">
+      <div class="top"><span class="icon">🎨</span><span class="badge">接受詢問</span></div>
+      <h2>Q版頭像・招生海報設計</h2>
+      <ul class="feat">
+        <li>照片做成 Q 版頭像：單人、情侶、全家福</li>
+        <li>遊戲公會・血盟招生海報、宣傳圖</li>
+        <li>寵物 Q 版紀念圖也可以</li>
+        <li>風格先給你看範例，喜歡再做</li>
+      </ul>
+      <div class="price"><span class="ask">價格洽詢</span></div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="shop">
+      <div class="top"><span class="icon">🍜</span><span class="badge new">新品</span></div>
+      <h2>餐飲線上點餐系統</h2>
+      <ul class="feat">
+        <li>客人看菜單點餐、購物車結帳</li>
+        <li>外帶取餐或內用桌號，指定取餐時間</li>
+        <li>取餐編號查進度，不用排隊等</li>
+        <li>店家接單、菜單管理、售完標記</li>
+        <li>今日訂單數與營業額一目了然</li>
+      </ul>
+      <div class="price"><span class="ask">價格洽詢</span></div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="shop">
+      <div class="top"><span class="icon">🐶</span><span class="badge new">新品</span></div>
+      <h2>寵物美容預約系統</h2>
+      <ul class="feat">
+        <li>預約排程，同一時段滿了自動擋下</li>
+        <li>服務可複選，自動算價</li>
+        <li>寵物會員紀錄：品種、體重、個性提醒</li>
+        <li>美容歷史與累計消費</li>
+        <li>今日預約、預估收入總覽</li>
+      </ul>
+      <div class="price"><span class="ask">價格洽詢</span></div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="shop work">
+      <div class="top"><span class="icon">🏫</span><span class="badge new">新品</span></div>
+      <h2>教室報名點名系統</h2>
+      <ul class="feat">
+        <li>課程管理：老師、時間、教室、名額、學費</li>
+        <li>學生報名額滿自動候補，有人取消自動遞補</li>
+        <li>上課點名：出席、遲到、請假、缺席</li>
+        <li>繳費紀錄，應收、已收、未收清楚</li>
+      </ul>
+      <div class="price"><span class="ask">價格洽詢</span></div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="work shop">
+      <div class="top"><span class="icon">📦</span><span class="badge new">新品</span></div>
+      <h2>倉庫庫存系統</h2>
+      <ul class="feat">
+        <li>商品庫存、分類、存放位置管理</li>
+        <li>進貨、出貨一鍵登記，數量不足會擋下</li>
+        <li>盤點填實際數量，自動修正算差異</li>
+        <li>低庫存紅色提醒，進出貨紀錄查詢</li>
+      </ul>
+      <div class="price"><span class="ask">價格洽詢</span></div>
+      <div class="custom">✦ 都可以客製化</div>
+      <div class="actions">
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加 LINE 詢問</a>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="how">
+    <h2>怎麼買？怎麼問？</h2>
+    <p>加官方 LINE，告訴我們你想要哪一套，我們會說明開通方式。</p>
+    <p>想要的功能不一樣也沒關係，都可以客製化，先聊聊你的需求。</p>
+    <img class="qr" src="line-qr.png" alt="官方 LINE 二維碼">
+    <div class="line-id">@036wntvk</div>
+    <div class="hero-btns">
+      <a class="btn btn-line" href="https://line.me/R/ti/p/@036wntvk" target="_blank" rel="noopener">加好友詢問</a>
+      <button class="btn copy" id="copyBtn" type="button">複製 LINE ID</button>
+    </div>
+  </section>
+
+  <footer>🔥 火焰出品・商品總覽<br>官方 LINE @036wntvk</footer>
+</main>
+
+<div class="toast" id="toast">已複製 @036wntvk</div>
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    var f=b.dataset.f;
+    document.querySelectorAll('.card').forEach(function(c){
+      c.classList.toggle('hide', f!=='all' && c.dataset.cat.split(' ').indexOf(f)===-1);
+    });
+  });
+});
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('toast');
+  function show(){t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1800)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText('@036wntvk').then(show).catch(show);
+  }else{
+    var i=document.createElement('input');i.value='@036wntvk';document.body.appendChild(i);
+    i.select();try{document.execCommand('copy')}catch(e){}i.remove();show();
+  }
+});
+</script>
+</body>
+</html>
