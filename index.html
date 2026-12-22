@@ -34,7 +34,7 @@ footer{text-align:center;color:#c9a582;font-size:14px;margin:32px 0}.hide{displa
 </style></head><body><main class="wrap">
 <section class="hero"><img src="./avatar.png" alt="火焰出品 Q版娃娃"><h1>商品總覽</h1>
 <p class="sub">遊戲分寶、上班族工具、公司管理、店家系統，一次看完我們家賣什麼。全部都可以客製化。</p>
-<div class="btns"><a class="btn orange" href="#products">看全部商品</a><a class="btn outline" href="#contact">💬 加 LINE 詢問</a></div></section>
+<div class="btns"><a class="btn orange" href="#products">看全部商品</a><a class="btn outline" href="contact.html">💬 加 LINE 詢問</a></div></section>
 <nav class="filters" id="filters"></nav>
 <section class="grid" id="products"></section><p class="empty hide" id="empty">這個分類目前沒有商品</p>
 <section class="box"><h2>怎麼買？</h2><div class="steps">
@@ -42,8 +42,7 @@ footer{text-align:center;color:#c9a582;font-size:14px;margin:32px 0}.hide{displa
 <div class="step"><span class="num">2</span><div><b>加 LINE 詢問</b><p>加官方 LINE 告訴我們想要哪個系統，我們幫你開通。</p></div></div>
 <div class="step"><span class="num">3</span><div><b>開通使用</b><p>付款後幫你開通帳號，手機、電腦都能用，還可安裝成 App。</p></div></div></div>
 <div class="banner">全部商品都可以客製化。想要的功能直接跟我們說！</div></section>
-<section class="contact" id="contact"><h2>聯絡我們</h2><p>官方 LINE 掃碼加入，詢問商品、客製化、開通都找這裡。</p>
-<img class="qr" src="./line-qr.png" alt="官方 LINE 二維碼"><div class="lineid">@036wntvk<button class="copy" id="copy">複製</button></div></section>
+
 <footer>火焰出品・商品持續增加中，新系統上架會更新在這頁。</footer></main>
 <script>
 const P=[
@@ -66,6 +65,6 @@ const check='<svg class="check" viewBox="0 0 24 24" aria-hidden="true"><circle c
 el.innerHTML=`<div class="visual">${p[10]?`<img src="./${p[10]}" alt="${p[0]}商品圖" loading="lazy" onerror="this.onerror=null;this.src='./avatar.png'">`:`<span class="icon">${p[4]}</span>`}<span class="badge status ${p[3]}">${p[2]}</span><span class="badge cat">${p[1]}</span></div>
 <div class="body"><h2>${p[0]}</h2><p class="intro">${p[5]}</p><ul>${p[6].map(x=>`<li>${check}<span>${x}</span></li>`).join('')}</ul>
 <div class="price"><b>${p[7]}</b><span>${p[8]}</span></div>
-<div class="actions">${p[9]?`<a class="btn outline" target="_blank" rel="noopener" href="${p[9]}">前往網站</a>`:''}<a class="btn orange" href="#contact">加 LINE 詢問</a></div></div>`;G.appendChild(el)});
+<div class="actions">${p[9]?`<a class="btn outline" target="_blank" rel="noopener" href="${p[9]}">前往網站</a>`:''}<a class="btn orange" href="contact.html">加 LINE 詢問</a></div></div>`;G.appendChild(el)});
 document.getElementById('copy').onclick=e=>{navigator.clipboard&&navigator.clipboard.writeText('@036wntvk');e.target.textContent='已複製';setTimeout(()=>e.target.textContent='複製',2000)};
 </script></body></html>
