@@ -1,12 +1,12 @@
 <!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>火焰出品｜商品總覽</title><meta name="description" content="火焰出品商品總覽，全部都可以客製化。官方 LINE @036wntvk">
-<link rel="icon" href="avatar.png"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="./avatar.png"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}body{background:#0b0705;color:#fff6e8;font-family:"Noto Sans TC",sans-serif}
 .wrap{max-width:1024px;margin:auto;padding:0 16px}.hero{text-align:center;padding:32px 0 24px;position:relative}
 .hero:before{content:"";position:absolute;inset:0;height:288px;background:radial-gradient(circle at 50% 0,rgba(255,122,26,.35),transparent 70%)}
-.hero>*{position:relative}.hero img{width:192px;height:192px;border-radius:50%;object-fit:cover;box-shadow:0 0 50px rgba(255,122,26,.55)}
-@media(min-width:640px){.hero img{width:224px;height:224px}h1{font-size:48px!important}.grid{grid-template-columns:1fr 1fr!important}.steps{grid-template-columns:repeat(3,1fr)!important}}
+.hero>*{position:relative}.hero img{background:#2a170b;width:192px;height:192px;border-radius:50%;object-fit:cover;box-shadow:0 0 50px rgba(255,122,26,.55)}
+@media(min-width:640px){.hero img{background:#2a170b;width:224px;height:224px}h1{font-size:48px!important}.grid{grid-template-columns:1fr 1fr!important}.steps{grid-template-columns:repeat(3,1fr)!important}}
 h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:36px;color:#ffc53d;margin-top:16px}
 .sub{color:#c9a582;max-width:576px;margin:10px auto 0}.btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:20px}
 .btn{border-radius:999px;padding:10px 20px;font-weight:900;text-decoration:none}.orange{background:#ff7a1a;color:#2a1200}.outline{border:1px solid #ffc53d;color:#ffc53d}
@@ -14,11 +14,11 @@ h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:36px;color:#ffc53
 .filters button.on{background:#ffc53d;color:#451a03;font-weight:900}
 .grid{display:grid;grid-template-columns:1fr;gap:20px}.card{background:#1c1008;border:1px solid #4a2c14;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
 .visual{height:176px;position:relative;background:radial-gradient(circle,rgba(255,122,26,.45),#170b04 75%);display:grid;place-items:center}
-.visual img{width:100%;height:100%;object-fit:cover}.icon{font-size:84px;color:#ffc53d;text-shadow:0 0 30px rgba(255,122,26,.8)}
+.visual img{width:100%;height:100%;object-fit:cover;display:block;background:#2a170b}.icon{font-size:84px;color:#ffc53d;text-shadow:0 0 30px rgba(255,122,26,.8)}
 .badge{position:absolute;top:12px;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:900}.status{left:12px}.cat{right:12px;background:rgba(0,0,0,.6);color:#ffc53d}
 .free{background:#059669;color:#fff}.hot{background:#ffc53d;color:#451a03}.askb{background:#a21caf;color:#fff}
 .body{padding:20px;display:flex;flex-direction:column;flex:1}h2{font-family:"Noto Serif TC",serif;font-weight:900;font-size:24px}
-.intro{color:#c9a582;margin-top:4px}ul{list-style:none;padding:0;margin-top:12px;color:#e8d5bd}li{padding-left:22px;position:relative;margin:4px 0}li:before{content:"✓";position:absolute;left:0;color:#ff7a1a;font-weight:900}
+.intro{color:#c9a582;margin-top:4px}ul{list-style:none;padding:0;margin-top:12px;color:#e8d5bd}li{display:flex;gap:8px;align-items:flex-start;margin:5px 0}.check{width:18px;height:18px;flex:none;margin-top:2px}
 .price{border-top:1px solid #4a2c14;margin-top:16px;padding-top:14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .price b{font-family:"Noto Serif TC",serif;font-size:30px;color:#ffc53d}.price span{color:#c9a582;font-size:14px}
 .actions{display:flex;gap:8px;margin-top:16px}.actions .btn{flex:1;text-align:center}
@@ -32,7 +32,7 @@ h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:36px;color:#ffc53
 .copy{margin-left:8px;border-radius:999px;border:1px solid #ffc53d;background:none;color:#ffc53d;padding:6px 14px;font-weight:700;cursor:pointer}
 footer{text-align:center;color:#c9a582;font-size:14px;margin:32px 0}.hide{display:none}.empty{color:#c9a582;text-align:center;padding:30px}
 </style></head><body><main class="wrap">
-<section class="hero"><img src="avatar.png" alt="火焰出品"><h1>商品總覽</h1>
+<section class="hero"><img src="./avatar.png" alt="火焰出品 Q版娃娃"><h1>商品總覽</h1>
 <p class="sub">遊戲分寶、上班族工具、公司管理、店家系統，一次看完我們家賣什麼。全部都可以客製化。</p>
 <div class="btns"><a class="btn orange" href="#products">看全部商品</a><a class="btn outline" href="#contact">💬 加 LINE 詢問</a></div></section>
 <nav class="filters" id="filters"></nav>
@@ -43,7 +43,7 @@ footer{text-align:center;color:#c9a582;font-size:14px;margin:32px 0}.hide{displa
 <div class="step"><span class="num">3</span><div><b>開通使用</b><p>付款後幫你開通帳號，手機、電腦都能用，還可安裝成 App。</p></div></div></div>
 <div class="banner">全部商品都可以客製化。想要的功能直接跟我們說！</div></section>
 <section class="contact" id="contact"><h2>聯絡我們</h2><p>官方 LINE 掃碼加入，詢問商品、客製化、開通都找這裡。</p>
-<img class="qr" src="line-qr.png" alt="官方 LINE 二維碼"><div class="lineid">@036wntvk<button class="copy" id="copy">複製</button></div></section>
+<img class="qr" src="./line-qr.png" alt="官方 LINE 二維碼"><div class="lineid">@036wntvk<button class="copy" id="copy">複製</button></div></section>
 <footer>火焰出品・商品持續增加中，新系統上架會更新在這頁。</footer></main>
 <script>
 const P=[
@@ -62,8 +62,9 @@ const cats=["全部","遊戲工具","上班族工具","公司管理","店家工�
 const F=document.getElementById('filters'),G=document.getElementById('products');
 cats.forEach((c,i)=>{let b=document.createElement('button');b.textContent=c;if(!i)b.className='on';b.onclick=()=>{F.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');let n=0;G.querySelectorAll('.card').forEach(card=>{let show=c==='全部'||card.dataset.cat===c;card.classList.toggle('hide',!show);if(show)n++});document.getElementById('empty').classList.toggle('hide',n>0)};F.appendChild(b)});
 P.forEach(p=>{let el=document.createElement('article');el.className='card';el.dataset.cat=p[1];
-el.innerHTML=`<div class="visual">${p[10]?`<img src="${p[10]}" alt="">`:`<span class="icon">${p[4]}</span>`}<span class="badge status ${p[3]}">${p[2]}</span><span class="badge cat">${p[1]}</span></div>
-<div class="body"><h2>${p[0]}</h2><p class="intro">${p[5]}</p><ul>${p[6].map(x=>`<li>${x}</li>`).join('')}</ul>
+const check='<svg class="check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#ffc53d" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#ffc53d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+el.innerHTML=`<div class="visual">${p[10]?`<img src="./${p[10]}" alt="${p[0]}商品圖" loading="lazy" onerror="this.onerror=null;this.src='./avatar.png'">`:`<span class="icon">${p[4]}</span>`}<span class="badge status ${p[3]}">${p[2]}</span><span class="badge cat">${p[1]}</span></div>
+<div class="body"><h2>${p[0]}</h2><p class="intro">${p[5]}</p><ul>${p[6].map(x=>`<li>${check}<span>${x}</span></li>`).join('')}</ul>
 <div class="price"><b>${p[7]}</b><span>${p[8]}</span></div>
 <div class="actions">${p[9]?`<a class="btn outline" target="_blank" rel="noopener" href="${p[9]}">前往網站</a>`:''}<a class="btn orange" href="#contact">加 LINE 詢問</a></div></div>`;G.appendChild(el)});
 document.getElementById('copy').onclick=e=>{navigator.clipboard&&navigator.clipboard.writeText('@036wntvk');e.target.textContent='已複製';setTimeout(()=>e.target.textContent='複製',2000)};
