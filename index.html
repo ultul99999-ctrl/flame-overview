@@ -71,6 +71,6 @@ const check='<svg class="check" viewBox="0 0 24 24" aria-hidden="true"><circle c
 el.innerHTML=`<div class="visual${p[0]==='火焰DC機器人'?' dc':''}">${p[10]?`<img src="./${p[10]}" alt="${p[0]}商品圖" loading="lazy" onerror="this.onerror=null;this.src='./avatar.png'">`:`<span class="icon">${p[4]}</span>`}<span class="badge status ${p[3]}">${p[2]}</span><span class="badge cat">${p[1]}</span></div>
 <div class="body"><h2>${p[0]}</h2><p class="intro">${p[5]}</p><ul>${p[6].map(x=>`<li>${check}<span>${x}</span></li>`).join('')}</ul>
 <div class="price"><b>${p[7]}</b><span>${p[8]}</span></div>
-<div class="actions">${p[9]?`<a class="btn outline" target="_blank" rel="noopener" href="${p[9]}">${p[11]||'前往網站'}</a>`:''}<a class="btn orange" href="contact.html">加 LINE 詢問</a></div></div>`;G.appendChild(el)});
+<div class="actions">${p[9]?`<a class="btn outline" target="_blank" rel="noopener" href="${p[9]}">${p[11]||'前往網站'}</a>`:''}${p[0]==='火焰DC機器人'?`<a class="btn orange" target="_blank" href="./dc-poster.webp">查看說明</a>`:`<a class="btn orange" href="contact.html">加 LINE 詢問</a>`}</div></div>`;G.appendChild(el)});
 document.getElementById('copy').onclick=e=>{navigator.clipboard&&navigator.clipboard.writeText('@036wntvk');e.target.textContent='已複製';setTimeout(()=>e.target.textContent='複製',2000)};
 </script></body></html>
