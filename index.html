@@ -15,8 +15,8 @@ h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:36px;color:#ffc53
 .grid{display:grid;grid-template-columns:1fr;gap:20px}.card{background:#1c1008;border:1px solid #4a2c14;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
 .visual{height:176px;min-height:176px;max-height:176px;flex:none;overflow:hidden;position:relative;background:radial-gradient(circle,rgba(255,122,26,.45),#170b04 75%);display:grid;place-items:center}
 .visual img{position:absolute;inset:0;width:100%;height:176px;object-fit:contain;object-position:center;mix-blend-mode:screen;display:block}.icon{font-size:84px;color:#ffc53d;text-shadow:0 0 30px rgba(255,122,26,.8)}
-.visual.dc{height:176px;min-height:176px;max-height:176px;background:#000}
-.visual.dc img{height:176px;object-fit:contain;object-position:center;mix-blend-mode:normal;filter:contrast(1.22) saturate(1.35) brightness(1.06)}
+.visual.dc{height:176px;min-height:176px;max-height:176px;background:radial-gradient(circle at center,rgba(255,170,40,.95) 0,rgba(255,110,0,.75) 32%,rgba(180,50,0,.45) 55%,#170b04 82%);box-shadow:inset 0 0 55px rgba(255,122,26,.75)}
+.visual.dc img{height:176px;object-fit:contain;object-position:center;mix-blend-mode:screen;filter:contrast(1.22) saturate(1.35) brightness(1.06) drop-shadow(0 0 16px rgba(255,140,0,.95))}
 .badge{position:absolute;top:12px;z-index:2;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:900;box-shadow:0 2px 10px rgba(0,0,0,.65)}.status{left:12px}.cat{right:12px;background:rgba(0,0,0,.78);color:#ffc53d}
 .free{background:#059669;color:#fff}.hot{background:#ffc53d;color:#451a03}.askb{background:#a21caf;color:#fff}
 .body{padding:20px;display:flex;flex-direction:column;flex:1;background:#1c1008;position:relative;z-index:1}h2{font-family:"Noto Serif TC",serif;font-weight:900;font-size:24px}
@@ -50,7 +50,7 @@ footer{text-align:center;color:#c9a582;font-size:14px;margin:32px 0}.hide{displa
 const P=[
 ["火焰分寶","遊戲工具","前7天免費","hot","🔥","血盟・公會分寶，自動算分紅",["幹部開單、成員 +1 參與","競標或固定金額","金庫抽成後自動均分","天幣・元寶分開算","待繳交、庫存、轉帳、掛賣","都可以客製化"],"NT$999／月","前7天免費・季付 NT$2,699・年付 NT$9,999","https://guild-website-onc0.onrender.com","fenbao.png?v=7"],
 ["公會團本排班表","遊戲工具","前7天免費","hot","⚔️","魔獸團本排班，前7天免費試用",["團本首領、集合時間排班","坦克・治療・輸出名額配置","成員報名、候補、請假","點名到場、缺席統計","公告文字一鍵複製","都可以客製化"],"NT$499／月","前7天免費・季付 NT$1,299・年付 NT$4,999","https://raid-website.onrender.com"],
-["火焰DC機器人","遊戲工具","試用15天","free","🤖","Discord 伺服器管理機器人，免費試用15天",["防詐刪釣魚連結、自動禁言","迎賓卡、自動身分組、身分組領取","定時公告、抽獎、推廣任務領序號","上傳載點、私人語音房、人數頻道","機器人檢查權限","都可以客製化"],"試用15天","邀請進伺服器就能用・開版後一直使用","https://discord.com/oauth2/authorize?client_id=1586268410051035250&permissions=1099798015056&integration_type=0&scope=bot+applications.commands","flame-dc-bot.webp","邀請機器人"],
+["火焰DC機器人","遊戲工具","試用15天","free","🤖","Discord 伺服器管理機器人，免費試用15天",["防詐刪釣魚、自動刪廣告髒話","迎賓卡、身分組領取、工單客服","等級經驗升級給身分組、每日簽到商店","投票、遊戲組隊、定時公告、抽獎","YouTube／Twitch開播通知","警告踢人紀錄、私人語音房","都可以客製化"],"試用15天","邀請進伺服器就能用・開版後一直使用","https://discord.com/oauth2/authorize?client_id=1586268410051035250&permissions=1099798015056&integration_type=0&scope=bot+applications.commands","flame-dc-bot.webp","邀請機器人"],
 ["上班族薪資追蹤","上班族工具","熱賣中","hot","👛","每天記加班，自動估實領",["加班、津貼、請假每日記錄","自動估算本月實領","結算日彙總對薪資單","勞保、健保分開算","都可以客製化"],"NT$99","原價 NT$149・一次買斷","https://overtime-salary.onrender.com"],
 ["線上打卡","公司管理","熱賣中","hot","🕐","員工手機打卡，老闆好管理",["GPS 範圍把關","遲到、早退、加班記錄","補打卡、請假申請審核","月出勤匯出","都可以客製化"],"NT$299","原價 NT$399・公司數、員工數不設上限","https://clockin-a7rh.onrender.com"],
 ["工廠排班系統","公司管理","熱賣中","hot","📅","整月班表點格子排班",["早中晚班、員工班別管理","加班費自動估算","每月統計、班表匯出","都可以客製化"],"NT$299","原價 NT$399","https://shift-website-3kpr.onrender.com"],
