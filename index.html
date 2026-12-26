@@ -35,7 +35,7 @@ h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:36px;color:#ffc53
 footer{text-align:center;color:#c9a582;font-size:14px;margin:32px 0}.hide{display:none}.empty{color:#c9a582;text-align:center;padding:30px}
 </style></head><body><main class="wrap">
 <section class="hero"><img src="./avatar.png" alt="火焰出品 Q版娃娃"><h1>商品總覽</h1>
-<p class="sub">遊戲分寶、上班族工具、公司管理、店家系統，一次看完我們家賣什麼。全部都可以客製化。</p>
+<p class="sub">遊戲分寶、公司管理、店家系統，一次看完我們家賣什麼。全部都可以客製化。</p>
 <div class="btns"><a class="btn orange" href="#products">看全部商品</a><a class="btn outline" href="contact.html">💬 加 LINE 詢問</a></div></section>
 <nav class="filters" id="filters"></nav>
 <section class="grid" id="products"></section><p class="empty hide" id="empty">這個分類目前沒有商品</p>
@@ -62,7 +62,7 @@ const P=[
 ["健身房會員預約系統","店家工具","客製洽詢","askb","🏋️","會員預約教練課、扣堂數",["教練課預約排程","堂數自動扣除","到期提醒","都可以客製化"],"價格洽詢","可客製化"],
 ["租屋房東收租系統","公司管理","客製洽詢","askb","🏠","房東收租、房客維修通報",["租金到期提醒","繳租紀錄清楚","維修通報管理","都可以客製化"],"價格洽詢","可客製化"],
 ["汽車美容保養預約系統","店家工具","客製洽詢","askb","🚗","洗車、鍍膜、保養預約",["客人選項目和時間","老闆接單管理","回廠時間提醒","都可以客製化"],"價格洽詢","可客製化"]];
-const cats=["全部","遊戲工具","上班族工具","公司管理","店家工具","設計接案"];
+const cats=["全部","遊戲工具","公司管理","店家工具","設計接案"];
 const F=document.getElementById('filters'),G=document.getElementById('products');
 cats.forEach((c,i)=>{let b=document.createElement('button');b.textContent=c;if(!i)b.className='on';b.onclick=()=>{F.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');let n=0;G.querySelectorAll('.card').forEach(card=>{let show=c==='全部'||card.dataset.cat===c;card.classList.toggle('hide',!show);if(show)n++});document.getElementById('empty').classList.toggle('hide',n>0)};F.appendChild(b)});
 P.forEach(p=>{let el=document.createElement('article');el.className='card';el.dataset.cat=p[1];
